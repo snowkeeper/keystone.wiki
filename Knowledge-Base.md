@@ -1,4 +1,4 @@
-[**Home**](Learn) > **Knowledge Base**
+[**Learn**](Home) > **Knowledge Base**
 
 1. [[What coding standard should I use when contributing to KeystoneJS?|Coding-Standards]]
 1. [[How to Migrate from 0.2.x to 0.3.x|0.2.x-to-0.3.x-Changes]]
