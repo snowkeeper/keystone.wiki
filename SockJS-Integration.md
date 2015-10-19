@@ -23,7 +23,7 @@ module.exports = function(keystone, callback) {
 ### Incorporate into your app
 In your main keystone setup file add:
 ```javascript
-var sock = require('./sockjs.js');
+var socks = require('./sockjs.js');
 var keystone = require('keystone');
 
 keystone.init(...)
