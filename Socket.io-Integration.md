@@ -2,7 +2,7 @@
 ### Create a module to export your socket setup.
 socket.io.js
 ```javascript
-var	keystone = require('keystone');
+var keystone = require('keystone');
 var sock = require('socket.io')();
 var sharedsession = require("express-socket.io-session");
 
