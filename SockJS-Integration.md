@@ -33,7 +33,7 @@ keystone.start({
         socks(keystone, function(io) {
             var socket = keystone.set('io',io)
             .get('io');
-            io.emit('ready');
+            socket.emit('ready');
         }
     },
 });
