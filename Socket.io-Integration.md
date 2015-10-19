@@ -1,5 +1,4 @@
-## Integrate socket.io into a KwystoneJS app.
-
+## Integrate socket.io
 ### Create a module to export your socket setup.
 socket.io.js
 ```javascript
