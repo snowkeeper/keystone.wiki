@@ -28,7 +28,6 @@ var keystone = require('keystone');
 
 keystone.init(...)
 keystone.start({
-    /* onStart: works as well */
     onHttpServerCreated: function() {
         socks(keystone, function(io) {
             var socket = keystone.set('io',io)
