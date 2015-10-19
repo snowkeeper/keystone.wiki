@@ -1,5 +1,4 @@
 [**Learn**](Home) > [**Code Examples**](Code-Examples) > **Socket.io**
-
 ## Integrate socket.io
 ### Create a module to export your socket setup.
 socket.io.js
