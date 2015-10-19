@@ -1,5 +1,4 @@
 [**Learn**](Home) > [**Code Examples**](Code-Examples) > **Email Templating**
-
 ## Create an email with a custom template engine
 
 We will use the **Email** options `templateCompile` and `templateRender`.  
