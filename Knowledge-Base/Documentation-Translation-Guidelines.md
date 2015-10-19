@@ -1,4 +1,4 @@
-[**Home**](Home) > [**Knowledge Base**](Knowledge-Base) > **Documentation Translation Guidelines**
+[**Learn**](Home) > [**Knowledge Base**](Knowledge-Base) > **Documentation Translation Guidelines**
 
 ## Documentation Translation Guidelines    
 Keystone's source language is [English](http://keystonejs.com/).  We have a [Chinese](http://keystonejs.com/zh/) translation currently available.  A **Spanish** translation will be coming soon. Any new documentation should include the source language before it can be merged.    
