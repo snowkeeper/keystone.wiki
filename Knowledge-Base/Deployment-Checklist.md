@@ -1,4 +1,4 @@
-[**Home**](Home) > [**Knowledge Base**](Knowledge-Base) > **Deployment Checklist**
+[**Learn**](Home) > [**Knowledge Base**](Knowledge-Base) > **Deployment Checklist**
 
 ## Deployment checklist
 Below is a list of things you must review before deploying a Keystone app
