@@ -1,3 +1,3 @@
 [**Learn**](Home) > **Code Examples**
 
-1. [[Email Example]]
+1. [[Socket.io Integration]]
