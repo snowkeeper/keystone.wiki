@@ -24,48 +24,42 @@ module.exports = function(callback) {
 	
 	/* auth middleware */
 	/** 
-	 * check for custom auth function
-	 * opts.auth = function(socket, next) { next();}
+	 * function(socket, next) { next();}
 	 * should add user credentials to socket.handshake.session.user
 	 * must call next to proceed
 	 * call next with argument to error out
 	 * */
-	if(_.isFunction(opts.auth)) {
-		// user function
-		var authFunction = opts.auth;
-	
-	} else {
-		// check for a session and see if the user can
-		var authFunction = function(socket, next) {
-			if (socket.handshake.session) {
-				debug('live socket session', socket.handshake.session)
-				var session = socket.handshake.session;
-				if(!session.userId) {
-					debug('request without userId session');
-					return next(new Error('Authentication error'));
-				} else {
-					var User = keystone.list(keystone.get('user model'));
-					User.model.findById(session.userId).exec(function(err, user) {
-
-						if (err) {
-							return next(new Error(err));
-						}
-						if(!user.isAdmin) {
-							return next(new Error('User is not authorized'))
-						}
-						session.user = user;
-						next();
-
-					});
-				
-				}
+	// check for a session and see if the user can
+	var authFunction = function(socket, next) {
+		if (socket.handshake.session) {
+			debug('live socket session', socket.handshake.session)
+			var session = socket.handshake.session;
+			if(!session.userId) {
+				debug('request without userId session');
+				return next(new Error('Authentication error'));
 			} else {
-				debug('session error');
-				next(new Error('Authentication session error'));
+				var User = keystone.list(keystone.get('user model'));
+				User.model.findById(session.userId).exec(function(err, user) {
+
+					if (err) {
+						return next(new Error(err));
+					}
+					if(!user.isAdmin) {
+						return next(new Error('User is not authorized'))
+					}
+					session.user = user;
+					next();
+
+				});
+			
 			}
-		
-		} // end auth function
-	} // end auth seletion
+		} else {
+			debug('session error');
+			next(new Error('Authentication session error'));
+		}
+	
+	} // end auth function
+	
 	
 	/* add auth middleware */
 	listNamespace.use(function(socket, next){
