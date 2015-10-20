@@ -107,7 +107,7 @@ keystone.start();
 
 ```
 
-### Models
+## Models
 **models/User.js**
 ```javascript
 var keystone = require('keystone');
@@ -302,7 +302,7 @@ Enquiry.register();
 
 ```
 
-### Routes
+## Routes
 **routes/index.js**
 ```javascript
 
@@ -680,7 +680,7 @@ exports = module.exports = function(req, res) {
 	view.render('post');
 };
 ```
-### Views
+## Views
 **templates/layouts/default.jade**
 ```javascript
 include ../mixins/flash-messages
