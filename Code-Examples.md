@@ -1,5 +1,6 @@
 [**Learn**](Home) > **Code Examples**
 
 1. [[Email with custom template engine]]
+1. [[Email using Mandrill templates]]
 1. [[Socket.io Integration]]
 1. [[SockJS Integration]]
