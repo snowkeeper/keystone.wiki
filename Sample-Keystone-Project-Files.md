@@ -3,7 +3,7 @@
 
 This example is pulled from the files that `yo keystone` will create for you.
 
-**index.js**
+##### index.js
 ```javascript
 // Simulate config options from your production environment by
 // customising the .env file in your project's root folder.
@@ -108,7 +108,7 @@ keystone.start();
 ```
 
 ## Models
-**models/User.js**
+##### models/User.js
 ```javascript
 var keystone = require('keystone');
 var Types = keystone.Field.Types;
@@ -149,7 +149,7 @@ User.defaultColumns = 'name, email, isAdmin';
 User.register();
 
 ```
-**models/Post.js**
+##### models/Post.js
 ```javascript
 var keystone = require('keystone');
 var Types = keystone.Field.Types;
@@ -185,7 +185,7 @@ Post.defaultColumns = 'title, state|20%, author|20%, publishedDate|20%';
 Post.register();
 
 ```
-**models/PostCategory.js**
+##### models/PostCategory.js
 ```javascript
 var keystone = require('keystone');
 
@@ -207,7 +207,7 @@ PostCategory.relationship({ ref: 'Post', path: 'categories' });
 PostCategory.register();
 
 ```
-**models/Gallery.js**
+##### models/Gallery.js
 ```javascript
 var keystone = require('keystone');
 var Types = keystone.Field.Types;
@@ -231,7 +231,7 @@ Gallery.add({
 Gallery.register();
 
 ```
-**models/Enquiry.js**
+##### models/Enquiry.js
 ```javascript
 var keystone = require('keystone');
 var Types = keystone.Field.Types;
@@ -303,7 +303,7 @@ Enquiry.register();
 ```
 
 ## Routes
-**routes/index.js**
+##### routes/index.js
 ```javascript
 
 var keystone = require('keystone');
@@ -334,7 +334,7 @@ exports = module.exports = function(app) {
 	
 };
 ```
-**routes/middleware.js**
+##### routes/middleware.js
 ```javascript
 /**
  * This file contains the common middleware used by your routes.
@@ -411,7 +411,7 @@ exports.requireUser = function(req, res, next) {
 };
 
 ```
-**routes/email.js**
+##### routes/email.js
 ```javascript
 /**
  * This file defines the email tests for your project.
@@ -458,7 +458,7 @@ module.exports = {
 };
 
 ```
-**routes/views/index.js**
+##### routes/views/index.js
 ```javascript
 var keystone = require('keystone');
 
@@ -477,7 +477,7 @@ exports = module.exports = function(req, res) {
 };
 
 ```
-**routes/views/blog.js**
+##### routes/views/blog.js
 ```javascript
 var keystone = require('keystone');
 var async = require('async');
@@ -567,7 +567,7 @@ exports = module.exports = function(req, res) {
 };
 
 ```
-**routes/views/contact.js**
+##### routes/views/contact.js
 ```javascript
 var keystone = require('keystone');
 var Enquiry = keystone.list('Enquiry');
@@ -610,7 +610,7 @@ exports = module.exports = function(req, res) {
 };
 
 ```
-**routes/views/gallery.js**
+##### routes/views/gallery.js
 ```javascript
 var keystone = require('keystone');
 
@@ -631,7 +631,7 @@ exports = module.exports = function(req, res) {
 };
 
 ```
-**routes/views/post.js**
+##### routes/views/post.js
 ```javascript
 var keystone = require('keystone');
 
@@ -681,7 +681,7 @@ exports = module.exports = function(req, res) {
 };
 ```
 ## Views
-**templates/layouts/default.jade**
+##### templates/layouts/default.jade
 ```javascript
 include ../mixins/flash-messages
 
@@ -795,7 +795,7 @@ html
 		block js
 
 ```
-**templates/emails/enquiry-notification.jade**
+##### templates/emails/enquiry-notification.jade
 ```javascript
 extends /layouts/default
 
@@ -823,7 +823,7 @@ block body-contents
 	+button({ url: '/keystone/enquiries/' + enquiry.id, label: 'Open Keystone' })
 
 ```
-**templates/mixins/flash-messages.jade**
+##### templates/mixins/flash-messages.jade
 ```javascript
 mixin flash-messages(messages)
 	if messages
@@ -851,7 +851,7 @@ mixin flash-message(message, type)
 		else
 			= message
 ```
-**templates/views/blog.jade**
+##### templates/views/blog.jade
 ```javascript
 extends ../layouts/default
 
@@ -930,7 +930,7 @@ block content
 						a(href='/blog/' + cat.key, class=data.category && data.category.id == cat.id ? 'active' : false).list-group-item= cat.name
 
 ```
-**templates/views/contact.jade**
+##### templates/views/contact.jade
 ```javascript
 extends ../layouts/default
 
@@ -968,7 +968,7 @@ block content
 						button(type='submit').btn.btn-primary Send
 
 ```
-**templates/views/gallery.jade**
+##### templates/views/gallery.jade
 ```javascript
 extends ../layouts/default
 
@@ -997,7 +997,7 @@ block content
 			h3.text-muted There are no image galleries yet.
 
 ```
-**templates/views/index.jade**
+##### templates/views/index.jade
 ```javascript
 extends ../layouts/default
 
@@ -1024,7 +1024,7 @@ block content
 			| <a href='https://twitter.com/keystonejs' target='_blank'>follow @keystonejs</a> on twitter for updates.
 
 ```
-**templates/views/post.jade**
+##### templates/views/post.jade
 ```javascript
 extends ../layouts/default
 
@@ -1057,7 +1057,7 @@ block content
 					!= data.post.content.full
 
 ```
-**templates/views/errors/404.jade**
+##### templates/views/errors/404.jade
 ```javascript
 extends ../../layouts/default
 
@@ -1066,7 +1066,7 @@ block content
 		h1 404
 		p.lead Sorry, the page you requested can't be found.
 ```
-**templates/views/errors/500.jade**
+##### templates/views/errors/500.jade
 ```javascript
 extends ../../layouts/default
 
