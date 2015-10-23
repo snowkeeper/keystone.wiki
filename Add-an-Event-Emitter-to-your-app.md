@@ -4,6 +4,21 @@ You can add Node's Event Emitter to your current app.
 
 `npm i events util` or `jspm i events util`
 
+## ES2015
+<div class="code-header"><h4>Gab.js</h4></div>
+<pre><code class="language-javascript lang-javascript">
+import {EventEmitter} from 'events'
+
+class Gab extends EventEmitter {
+	constructor() {
+		super()
+	}
+}
+
+export default new Gab()
+</code></pre>
+
+## ES5
 <div class="code-header"><h4>Gab.js</h4></div>
 <pre><code class="language-javascript lang-javascript">
 import {EventEmitter} from 'events'
