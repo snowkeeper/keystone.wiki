@@ -17,7 +17,7 @@ templateCompile: function(engine, contents, opts, path) {
 }
 ```
 ### `templateRender`    
-This function takes receives the compiled template and any locals to return the final html
+This function receives the compiled template and any locals.  It should return the final html.
 ```javascript
 templateRender: function(template, locals) {
     //calling the nunjucks compiled template render()
