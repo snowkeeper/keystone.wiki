@@ -2,7 +2,7 @@
 
 You can add Node's Event Emitter to your current app.
 
-`npm i events util` or `jspm i events util`
+`npm i events` or `jspm i events`
 
 ## ES2015
 <div class="code-header"><h4>Gab.js</h4></div>
@@ -21,36 +21,30 @@ export default new Gab()
 ## ES5
 <div class="code-header"><h4>Gab.js</h4></div>
 <pre><code class="language-javascript lang-javascript">
-import {EventEmitter} from 'events'
-import util from 'util'
+var EventEmitter = require('events').EventEmitter
 
-class Gab {
-	constructor() {
-		super()
-            EventEmitter.call(this);
-	}
+function Gab (){
+    EventEmitter.call(this);
 }
 
-util.inherits(Gab, EventEmitter)
+Gab.prototype = new EventEmitter;
 
-export default new Gab()
+module.exports =  new Gab()
 </code></pre>
 
 <div class="code-header"><h4>Gab.js - using lodash</h4></div>
 <pre><code class="language-javascript lang-javascript">
-import {EventEmitter} from 'events'
-import {extend} from 'lodash'
+var EventEmitter = require('events').EventEmitter
+var extend = require('lodash').extend
 
-class Gab {
-    constructor() {
-            super()
-	    EventEmitter.call(this);
-    }
+function Gab (){
+    EventEmitter.call(this);
 }
 
 extend(Gab.prototype, EventEmitter.prototype)
 
-export default new Gab()
+module.exports =  new Gab()
+
 </code></pre>
 
 ## Your App
