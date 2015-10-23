@@ -53,7 +53,7 @@ extend(Gab.prototype, EventEmitter.prototype)
 export default new Gab()
 </code></pre>
 
-Then in your app import and use
+## Your App
 <div class="code-header"><h4>App.js</h4></div>
 <pre><code class="language-javascript lang-javascript">
 import Gab from './Gab.js'
