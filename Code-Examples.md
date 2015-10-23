@@ -7,3 +7,4 @@
 1. [[SockJS Integration]]
 1. [[Custom validation in models]]
 1. [[Model Schema Plugins]]
+1. [[Add an Event Emitter to your app]]
