@@ -3,8 +3,8 @@
 You can use [mongoose plugins](http://plugins.mongoosejs.com) to easily extend one or more models.
 
 Consider we have a standard user model and want to flag the entries made by certain users.  We can use a plugin attached to each List.
-```javascript
-// flagUser.js
+<div class="code-header"><h4>flagUser.js</h4></div>
+<pre><code class="language-javascript lang-javascript">
 import keystone from 'keystone'
 let Types = keystone.Field.Types
 let flagged = keystone.get('my flagged users array')
@@ -27,14 +27,16 @@ export default (schema, options) {
         schema.path('flagged').index(options.index)
     }
 }
-
-// post.js
-import flagUser from './flagUser'
+</code></pre>
+<div class="code-header"><h4>models/post.js</h4></div>
+<pre><code class="language-javascript lang-javascript">
+import flagUser from '../flagUser'
 let Post = new Keystone.List('Post', { ... })
 Post.schema.plugin(flagUser, { index: true })
-
-// schedule.js
-import flagUser from './flagUser'
+</code></pre>
+<div class="code-header"><h4>models/schedule.js</h4></div>
+<pre><code class="language-javascript lang-javascript">
+import flagUser from '../flagUser'
 let Schedule = new Keystone.List('Schedule', { ... })
 Schedule.schema.plugin(flagUser, { index: true })
-```
+</code></pre>
