@@ -4,7 +4,7 @@ You can add Node's Event Emitter to your current app.
 
 `npm i events util` or `jspm i events util`
 
-<div class="code-header">Gab.js</div>
+<div class="code-header"><h4>Gab.js</h4></div>
 <pre><code class="language-javascript lang-javascript">
 import {EventEmitter} from 'events'
 import util from 'util'
@@ -20,7 +20,7 @@ util.inherits(Gab, EventEmitter)
 export default new Gab()
 </code></pre>
 
-<div class="code-header">Gab.js - using lodash</div>
+<div class="code-header"><h4>Gab.js - using lodash</h4></div>
 <pre><code class="language-javascript lang-javascript">
 import {EventEmitter} from 'events'
 import {extend} from 'lodash'
@@ -37,7 +37,7 @@ export default new Gab()
 </code></pre>
 
 Then in your app import and use
-<div class="code-header">App.js</div>
+<div class="code-header"><h4>App.js</h4></div>
 <pre><code class="language-javascript lang-javascript">
 import Gab from './Gab.js'
 
