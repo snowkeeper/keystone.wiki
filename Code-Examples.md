@@ -5,3 +5,4 @@
 1. [[Email using Mandrill templates]]
 1. [[Socket.io Integration]]
 1. [[SockJS Integration]]
+1. [[Custom validation in models]]
