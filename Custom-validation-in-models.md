@@ -5,7 +5,7 @@ Keystone's List feature is a wrapper aroung Monggose that provides some addition
 This means you can use any valid Mongoose parameters and  queries.  We can take advantage of this to add custom validation to fields in our model.
 
 <div class="code-header"><h4> via @freder on our gitter page:</h4></div>
-<pre><code style="language-javascript">
+<pre class="language-javascript"><code class="language-javascript">
 // custom validation
 // either english or farsi title must be provided
 function validateTitle(value) {
