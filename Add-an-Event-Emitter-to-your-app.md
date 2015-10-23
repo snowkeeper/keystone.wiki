@@ -11,7 +11,8 @@ import util from 'util'
 
 class Gab {
 	constructor() {
-		EventEmitter.call(this);
+		super()
+            EventEmitter.call(this);
 	}
 }
 
@@ -27,6 +28,7 @@ import {extend} from 'lodash'
 
 class Gab {
     constructor() {
+            super()
 	    EventEmitter.call(this);
     }
 }
